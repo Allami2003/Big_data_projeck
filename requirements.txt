@@ -1,0 +1,8 @@
+pyspark==4.3.0
+kafka-python>=2.2.0
+psycopg2-binary==2.9.10
+streamlit==1.42.2
+pandas==2.2.3
+plotly==6.0.0
+requests==2.32.3
+streamlit-autorefresh
